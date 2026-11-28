@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# The Vault
 
-## Getting Started
+> *"I don't save them because they're pretty. I save them because I felt something in the first second."*
 
-First, run the development server:
+**The Vault** is a personal visual archive — a single-page space for a handful of frames I never got tired of returning to. Not a gallery of things I shot, and not a moodboard built for a client brief. Just quiet skies, old machines, rooms where someone is building something, empty roads, planes waiting for the sun to go down, and light that looks like it's about to say something.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Live: [vault-tp.vercel.app](https://vault-tp.vercel.app)
+
+---
+
+## Why it exists
+
+Most bookmark folders and saved-image feeds bury what you actually care about under noise. **The Vault** slows that down to one intentional page:
+
+- **No infinite feed** — just a curated set of frames that hold a specific feeling.
+- **Tactile motion** — instead of static grids, each section responds to how you move through it on both desktop and mobile.
+- **Honest attribution** — *"Images are not mine. Taste is."* If any frame belongs to you, reach out and it will be credited or removed right away.
+
+---
+
+## Inside the page
+
+### 1. The Ring — *"Places I'd rather be."*
+An interactive 3D card stage with inertia, depth blur, and smooth entry choreography.
+- **Desktop:** A tilted 3D halo ring that responds to pointer lean and horizontal drag.
+- **Mobile:** A sweeping horizontal 3D arc sized for one-handed swiping, paired with a live frame label and counter (`01 / 08`).
+
+![Hero section — Places I'd rather be](./public/demo/screen-1.png)
+
+---
+
+### 2. The Statement
+Scroll-linked typography that illuminates character-by-character as you move down the page, revealing inline image pills between phrases.
+- **Desktop:** Hover any pill to dim the surrounding text and float a cursor-following preview.
+- **Mobile:** Tap any pill to focus its phrase and open a centered frame preview.
+
+![Statement section — scroll-revealed typography and inline frames](./public/demo/screen-2.png)
+
+---
+
+### 3. The Footer — *"Made slowly, in Ahmedabad."*
+Live Ahmedabad time (`Asia/Kolkata`), links, credits, and an oversized `"THE VAULT"` wordmark.
+- **Desktop:** Move your cursor across the lower wordmark canvas to leave a trail of fading frames.
+- **Mobile:** Tap any letter of `"THE VAULT"` to trigger an automatic directional reel of frames gliding across the wordmark.
+
+![Footer section — links, credits, and interactive wordmark](./public/demo/screen-3.png)
+
+---
+
+## Tech Stack
+
+- **Framework:** [Next.js 16](https://nextjs.org) (App Router) & React 19
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com)
+- **Motion & Scroll:** [Motion](https://motion.dev) (`motion/react`) & [Lenis](https://lenis.darkroom.engineering)
+- **Typography:** Geist Sans, Geist Mono & Instrument Serif via `next/font/google`
+- **Analytics:** Vercel Analytics
+
+---
+
+## Project Structure
+
+```text
+app/
+  page.tsx              # Single-page composition (Hero → Statement → Footer)
+  layout.tsx            # Fonts, metadata, Lenis smooth scroll, Analytics
+  globals.css           # Design tokens, theme bridge, keyframe animations
+components/
+  VaultHero.tsx         # Hero layout, headline, mobile caption & cues
+  HaloCardCarousel.tsx  # 3D halo ring (desktop) & curved 3D arc (mobile)
+  VaultStatement.tsx    # Scroll-scrubbed statement & interactive image pills
+  VaultFooter.tsx       # Credits, live IST clock & interactive wordmark
+lib/
+  images.ts             # Centralized image config for Hero, Statement & Footer
+public/
+  images/               # Curated archive frames
+  demo/                 # README preview screenshots
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Running Locally
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm install
+npm run dev
+```
 
-## Learn More
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-To learn more about Next.js, take a look at the following resources:
+To swap or update frames across any section, edit [`lib/images.ts`](./lib/images.ts).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Credits & Contact
 
-## Deploy on Vercel
+Images are not mine. Taste is.  
+If an image is yours and you'd like it credited or removed, email **[takshpatel022@gmail.com](mailto:takshpatel022@gmail.com)**.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Made slowly, in Ahmedabad by **Taksh Patel** — [Portfolio](https://takshpatel.vercel.app) · [GitHub](https://github.com/TakshPatel02) · [LinkedIn](https://www.linkedin.com/in/takshpatel02)
