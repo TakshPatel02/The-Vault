@@ -187,7 +187,7 @@ export function HaloCardCarousel({
       const centerX = state.width / 2;
 
       if (mob) {
-        // ── MOBILE: ~62vw hero center card, 9 cards, left-to-right flow, increasing index ──
+        // ── MOBILE: ~62vw hero center card, 8 cards, left-to-right flow, increasing index ──
         const activeCount = Math.min(images.length, 8);
         const centerY = state.height * 0.5;
         const cardBaseScale = (0.62 * state.width) / 160;
@@ -203,6 +203,8 @@ export function HaloCardCarousel({
         let bestCos = -2;
 
         images.forEach((_image, index) => {
+          if (index >= activeCount) return;
+
           const card = cardRefs.current[index];
           if (!card) return;
 

@@ -24,6 +24,7 @@ export const heroImages: HeroImage[] = [
   { src: "/images/image-6.jpg", alt: "The Vault archive frame 06", label: "OPEN SKY" },
   { src: "/images/image-41.jpg", alt: "The Vault archive frame 41", label: "SUNSET TARMAC" },
   { src: "/images/image-38.jpg", alt: "The Vault archive frame 38", label: "OLD MACHINE" },
+  { src: "/images/image-26.jpg", alt: "A quiet hillside at sunset", label: "LAST LIGHT" },
 ];
 
 export const statementChips = {
