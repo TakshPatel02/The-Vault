@@ -56,7 +56,7 @@ export const metadata: Metadata = {
       "A quiet, image-first gallery of frames I never got tired of. Spin the ring, scroll the statement, and play with the footer. Different animations on desktop and mobile.",
     images: [
       {
-        url: "https://res.cloudinary.com/portfolioblog/image/upload/v1795882535/Places_I_d_Rather_Be_Carousel_n1mewi.png",
+        url: "https://res.cloudinary.com/portfolioblog/image/upload/v1795882870/Places_I_d_Rather_Be_Carousel_gto7lb.webp",
         width: 1200,
         height: 630,
         alt: "The Vault: Places I'd rather be",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     title: "The Vault | Places I'd Rather Be",
     description:
       "A quiet, image-first gallery of frames I never got tired of. Built with Next.js and Framer Motion.",
-    images: ["https://res.cloudinary.com/portfolioblog/image/upload/v1795882535/Places_I_d_Rather_Be_Carousel_n1mewi.png"], // TODO
+    images: ["https://res.cloudinary.com/portfolioblog/image/upload/v1795882870/Places_I_d_Rather_Be_Carousel_gto7lb.webp"],
     creator: "@TakshPatel02",
   },
   formatDetection: {
