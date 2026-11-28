@@ -16,19 +16,19 @@ export interface StatementChipConfig {
 }
 
 export const heroImages: HeroImage[] = [
-  { src: "/images/image-1.jpg", alt: "The Vault archive frame 01", label: "QUIET HORIZON" },
-  { src: "/images/image-2.jpg", alt: "The Vault archive frame 02", label: "COASTAL DRIFT" },
-  { src: "/images/image-3.jpg", alt: "The Vault archive frame 03", label: "EMPTY ROAD" },
+  { src: "/images/image-40.jpg", alt: "The Vault archive frame 40", label: "QUIET HORIZON" },
+  { src: "/images/image-31.jpg", alt: "The Vault archive frame 31", label: "COASTAL DRIFT" },
+  { src: "/images/image-25.jpg", alt: "The Vault archive frame 25", label: "EMPTY ROAD" },
   { src: "/images/image-4.jpg", alt: "The Vault archive frame 04", label: "STILL WATER" },
   { src: "/images/image-5.jpg", alt: "The Vault archive frame 05", label: "GOLDEN HOUR" },
   { src: "/images/image-6.jpg", alt: "The Vault archive frame 06", label: "OPEN SKY" },
-  { src: "/images/image-7.jpg", alt: "The Vault archive frame 07", label: "SUNSET TARMAC" },
-  { src: "/images/image-8.jpg", alt: "The Vault archive frame 08", label: "OLD MACHINE" },
+  { src: "/images/image-41.jpg", alt: "The Vault archive frame 41", label: "SUNSET TARMAC" },
+  { src: "/images/image-38.jpg", alt: "The Vault archive frame 38", label: "OLD MACHINE" },
 ];
 
 export const statementChips = {
   skies: {
-    src: "/images/image-31.jpg",
+    src: "/images/image-2.jpg",
     alt: "Open sky",
     afterWord: "Quiet",
     focusWords: ["Quiet", "skies."],
@@ -68,12 +68,13 @@ export const statementChips = {
 export type StatementChipKey = keyof typeof statementChips;
 
 export const footerImages: string[] = [
-  "/images/image-31.jpg",
-  "/images/image-8.jpg",
-  "/images/image-24.jpg",
-  "/images/image-1.jpg",
-  "/images/image-4.jpg",
-  "/images/image-10.jpg",
-  "/images/image-22.jpg",
+  "/images/image-39.jpg",
+  "/images/image-21.jpg",
   "/images/image-29.jpg",
+  "/images/image-17.jpg",
+  "/images/image-18.jpg",
+  "/images/image-15.jpg",
+  "/images/image-11.jpg",
+  "/images/image-20.jpg",
+  "/images/image-13.jpg",
 ];
