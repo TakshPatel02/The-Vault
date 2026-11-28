@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
+import { footerImages as wordmarkImages } from "@/lib/images";
 
 const footerLinks = {
   find: [
@@ -17,17 +18,6 @@ const footerLinks = {
     { label: "Kura", href: null },
   ],
 };
-
-const wordmarkImages = [
-  "/images/image-31.jpg",
-  "/images/image-8.jpg",
-  "/images/image-24.jpg",
-  "/images/image-1.jpg",
-  "/images/image-4.jpg",
-  "/images/image-10.jpg",
-  "/images/image-22.jpg",
-  "/images/image-29.jpg",
-];
 
 type FooterCard = {
   id: number;

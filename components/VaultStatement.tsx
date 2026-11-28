@@ -10,6 +10,7 @@ import {
   useTransform,
   type MotionValue,
 } from "motion/react";
+import { statementChips as CHIPS, type StatementChipKey as ChipKey } from "@/lib/images";
 
 const LINES = [
   "Quiet skies. Old machines.",
@@ -24,21 +25,6 @@ const LINE_GROUPS = [LINES.slice(0, 3), LINES.slice(3)];
 const STATEMENT = LINES.join(" ");
 const DIM = "#d8d4cd";
 const LIT = "#111111";
-const CHIPS = {
-  skies: { src: "/images/image-31.jpg", alt: "Open sky", afterWord: "Quiet", focusWords: ["Quiet", "skies."] },
-  machines: { src: "/images/image-8.jpg", alt: "Classic car", afterWord: "Old", focusWords: ["Old", "machines."] },
-  building: { src: "/images/image-24.jpg", alt: "Design workspace", afterWord: "is", focusWords: ["is", "building", "something."] },
-  roads: { src: "/images/image-3.jpg", alt: "Empty road", afterWord: "Empty", focusWords: ["Empty", "roads."] },
-  planes: { src: "/images/image-7.jpg", alt: "Planes waiting for sunset", afterWord: "the", focusWords: ["Planes", "waiting", "for", "the", "sun", "to", "go", "down."] },
-  light: { src: "/images/image-9.jpg", alt: "Light at dusk", afterWord: "like", focusWords: ["Light", "that", "looks", "like", "it's", "about", "to", "say", "something."] },
-} satisfies Record<string, {
-  src: string;
-  alt: string;
-  afterWord: string;
-  focusWords: string[];
-}>;
-
-type ChipKey = keyof typeof CHIPS;
 
 export function VaultStatement() {
   const ref = useRef<HTMLElement>(null);

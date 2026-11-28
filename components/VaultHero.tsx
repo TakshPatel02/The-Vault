@@ -2,25 +2,15 @@
 
 import { useCallback, useState } from "react";
 import { HaloCardCarousel } from "@/components/HaloCardCarousel";
-
-const vaultImages = [
-  { src: "/images/image-1.jpg", alt: "The Vault archive frame 01", label: "QUIET HORIZON" },
-  { src: "/images/image-2.jpg", alt: "The Vault archive frame 02", label: "COASTAL DRIFT" },
-  { src: "/images/image-3.jpg", alt: "The Vault archive frame 03", label: "EMPTY ROAD" },
-  { src: "/images/image-4.jpg", alt: "The Vault archive frame 04", label: "STILL WATER" },
-  { src: "/images/image-5.jpg", alt: "The Vault archive frame 05", label: "GOLDEN HOUR" },
-  { src: "/images/image-6.jpg", alt: "The Vault archive frame 06", label: "OPEN SKY" },
-  { src: "/images/image-7.jpg", alt: "The Vault archive frame 07", label: "SUNSET TARMAC" },
-  { src: "/images/image-8.jpg", alt: "The Vault archive frame 08", label: "OLD MACHINE" },
-];
+import { heroImages } from "@/lib/images";
 
 export function VaultHero() {
   const [hasDragged, setHasDragged] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
   const handleFirstDrag = useCallback(() => setHasDragged(true), []);
 
-  const currentImage = vaultImages[activeIndex] ?? vaultImages[0];
-  const counter = `${String(activeIndex + 1).padStart(2, "0")} / ${String(vaultImages.length).padStart(2, "0")}`;
+  const currentImage = heroImages[activeIndex] ?? heroImages[0];
+  const counter = `${String(activeIndex + 1).padStart(2, "0")} / ${String(heroImages.length).padStart(2, "0")}`;
 
   return (
     <main className="relative flex h-[92svh] w-full flex-col justify-center overflow-hidden bg-bg-primary pb-6 pt-8 text-text-primary sm:block sm:h-svh sm:pb-0 sm:pt-0">
@@ -62,7 +52,7 @@ export function VaultHero() {
       {/* ── 3D carousel ── */}
       <div className="relative mt-7 h-[42vw] max-h-50 min-h-38.75 w-full sm:mt-0 sm:h-full sm:max-h-none sm:min-h-0">
         <HaloCardCarousel
-          images={vaultImages}
+          images={heroImages}
           onFirstDrag={handleFirstDrag}
           onActiveIndexChange={setActiveIndex}
         />
