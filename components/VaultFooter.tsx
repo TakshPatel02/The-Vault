@@ -12,10 +12,10 @@ const footerLinks = {
     { label: "Blog", href: "https://takshpatel02.hashnode.dev" },
   ],
   work: [
-    { label: "Mokuso", href: "https://mokuso-teal.vercel.app/" },
-    { label: "Shipyard", href: "https://shipyard-fm.vercel.app/" },
-    { label: "Koe", href: null },
-    { label: "Kura", href: null },
+    { label: "Mokuso", href: "https://mokuso-teal.vercel.app" },
+    { label: "Shipyard", href: "https://shipyard-fm.vercel.app" },
+    { label: "Component-labs", href: "https://component-labs.vercel.app" },
+    { label: "Keiko-log", href: "https://keiko-log.vercel.app" },
   ],
 };
 
